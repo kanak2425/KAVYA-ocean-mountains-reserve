@@ -1,0 +1,6 @@
+{
+  "name": "KAVYA Ocean & Mountain Reserve",
+  "description": "An immersive cinematic website for a world-class luxury resort featuring continuous scroll-driven camera tours, day-to-night transformations, and bespoke hospitality experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
